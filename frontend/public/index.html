@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    
+    <!-- Primary Meta Tags -->
+    <meta name="theme-color" content="#1E3A8A" />
+    <meta name="description" content="Portail officiel d'identification de la population congolaise - ONIP RDC. Inscription sécurisée des Congolais de l'étranger." />
+    <meta name="keywords" content="ONIP, identification, RDC, Congo, population, carte d'identité, Congolais de l'étranger" />
+    <meta name="author" content="Office National d'Identification de la Population" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://onipform.netlify.app/" />
+    <meta property="og:title" content="ONIP RDC - Portail d'Identification Nationale" />
+    <meta property="og:description" content="Portail officiel d'identification de la population congolaise - Inscription sécurisée des Congolais de l'étranger." />
+    <meta property="og:image" content="https://onipform.netlify.app/onip-logo.png" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://onipform.netlify.app/" />
+    <meta property="twitter:title" content="ONIP RDC - Portail d'Identification Nationale" />
+    <meta property="twitter:description" content="Portail officiel d'identification de la population congolaise." />
+    <meta property="twitter:image" content="https://onipform.netlify.app/onip-logo.png" />
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/logo512.png" />
+    
+    <title>ONIP RDC - Portail d'Identification Nationale</title>
+  </head>
+  <body>
+    <noscript>
+      <div style="display:flex;align-items:center;justify-content:center;min-height:100vh;background:#1E3A8A;color:white;font-family:sans-serif;text-align:center;padding:20px;">
+        <div>
+          <h1 style="font-size:24px;">🔒 JavaScript est requis</h1>
+          <p style="font-size:16px;opacity:0.9;">Veuillez activer JavaScript dans votre navigateur pour utiliser cette application.</p>
+          <p style="font-size:14px;opacity:0.7;margin-top:20px;">Office National d'Identification de la Population - RDC</p>
+        </div>
+      </div>
+    </noscript>
+    
+    <div id="root"></div>
+    
+    <!-- Performance: Load critical resources -->
+    <script>
+      // Detect if user is on slow connection
+      if ('connection' in navigator) {
+        if (navigator.connection.saveData) {
+          document.documentElement.setAttribute('data-save-data', 'true');
+        }
+      }
+    </script>
+  </body>
+</html>
